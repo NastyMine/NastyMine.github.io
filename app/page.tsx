@@ -13,9 +13,9 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="Georgie Melody home">
-          <span className="brand-g">G</span>
-          <span>GEORGIE MELODY</span>
+        <a className="brand" href="#top" aria-label="Mr Melody home">
+          <span className="brand-g">M</span>
+          <span>MR MELODY</span>
         </a>
         <nav className={menuOpen ? "nav open" : "nav"} aria-label="Main navigation">
           {["Music", "Videos", "Story", "Live", "News"].map((item) => (
@@ -35,7 +35,7 @@ export default function Home() {
         <div className="hero-shade" />
         <div className="hero-content">
           <p className="eyebrow"><span /> New single out now</p>
-          <h1>GEORGIE<br /><em>MELODY</em></h1>
+          <h1>MR<br /><em>MELODY</em></h1>
           <p className="hero-copy">Jamaican soul. Florida heat.<br />No rules between the lines.</p>
           <div className="hero-actions">
             <button className="primary-button" onClick={() => setPlaying(!playing)}>
@@ -99,7 +99,7 @@ export default function Home() {
           <p className="large-copy">FROM KINGSTON ROOTS<br />TO FLORIDA NIGHTS —<br /><em>THE SOUND TRAVELS.</em></p>
         </div>
         <div className="story-body">
-          <p>First-generation Jamaican. Florida raised. Georgie Melody makes music where memory, movement, and modern production meet.</p>
+          <p>First-generation Jamaican. Florida raised. Mr Melody makes music where memory, movement, and modern production meet.</p>
           <p>Reggae is the foundation. Dancehall brings the voltage. R&amp;B gives every line room to breathe. The result is honest, cinematic, and entirely independent.</p>
           <a className="text-link gold" href="#connect">Read the full story <Arrow /></a>
         </div>
@@ -109,7 +109,7 @@ export default function Home() {
       <section className="collab">
         <div className="collab-card">
           <p className="kicker light">Creative alliance</p>
-          <h2>GEORGIE MELODY<br /><span>×</span> NASTYNOYZ</h2>
+          <h2>MR MELODY<br /><span>×</span> NASTYNOYZ</h2>
           <p>Two backgrounds. One frequency. Artist vision meets German precision in the studio, the garage, and everywhere creation happens.</p>
           <div className="collab-tags"><span>PRODUCTION</span><span>ENGINEERING</span><span>CRAFT</span></div>
         </div>
@@ -168,9 +168,9 @@ export default function Home() {
       </section>
 
       <footer>
-        <a className="brand" href="#top"><span className="brand-g">G</span><span>GEORGIE MELODY</span></a>
+        <a className="brand" href="#top"><span className="brand-g">M</span><span>MR MELODY</span></a>
         <div className="socials"><a href="#connect">INSTAGRAM</a><a href="#connect">YOUTUBE</a><a href="#connect">TIKTOK</a><a href="#connect">SPOTIFY</a></div>
-        <p>© 2026 GEORGIE MELODY.<br />INDEPENDENTLY MADE.</p>
+        <p>© 2026 MR MELODY.<br />INDEPENDENTLY MADE.</p>
       </footer>
     </main>
   );

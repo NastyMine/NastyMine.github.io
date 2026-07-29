@@ -3,18 +3,18 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://georgie-melody.sites.openai.com"),
-  title: "Georgie Melody — Jamaican Soul. Florida Heat.",
-  description: "The official home of independent reggae, dancehall, and R&B artist Georgie Melody.",
+  title: "Mr Melody — Jamaican Soul. Florida Heat.",
+  description: "The official home of independent reggae, dancehall, and R&B artist Mr Melody.",
   icons: { icon: "/favicon.svg" },
   openGraph: {
-    title: "Georgie Melody — Jamaican Soul. Florida Heat.",
+    title: "Mr Melody — Jamaican Soul. Florida Heat.",
     description: "Reggae, dancehall, and R&B. Independently made.",
     type: "website",
-    images: [{ url: "/og.png", width: 1536, height: 882, alt: "Georgie Melody — Jamaican Soul. Florida Heat." }],
+    images: [{ url: "/og.png", width: 1536, height: 882, alt: "Mr Melody — Jamaican Soul. Florida Heat." }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Georgie Melody — Jamaican Soul. Florida Heat.",
+    title: "Mr Melody — Jamaican Soul. Florida Heat.",
     description: "Reggae, dancehall, and R&B. Independently made.",
     images: ["/og.png"],
   },
