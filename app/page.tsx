@@ -193,7 +193,11 @@ export default function Home() {
 
       <footer>
         <a className="brand" href="#top"><span className="brand-g">M</span><span>MR MELODY</span></a>
-        <div className="socials"><a href="#connect">INSTAGRAM</a><a href="#connect">YOUTUBE</a><a href="#connect">TIKTOK</a><a href="#connect">SPOTIFY</a></div>
+        <div className="socials">
+          <a href="https://www.instagram.com/darealgdonv/" target="_blank" rel="noreferrer">INSTAGRAM <Arrow /></a>
+          <a href="https://www.youtube.com/@mrmelody2420" target="_blank" rel="noreferrer">YOUTUBE <Arrow /></a>
+          <a href="https://www.tiktok.com/@roadrunazz" target="_blank" rel="noreferrer">TIKTOK <Arrow /></a>
+        </div>
         <p>© 2026 MR MELODY.<br />INDEPENDENTLY MADE.</p>
       </footer>
     </main>
