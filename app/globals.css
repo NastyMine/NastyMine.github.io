@@ -73,6 +73,18 @@ h1 em { margin-left:6vw; }
 .video-copy div strong,.video-copy div span { display:block; }
 .video-copy div strong { font:24px "Bebas Neue"; }
 .video-copy div span { margin-top:5px; color:#888; font-size:8px; letter-spacing:1.7px; }
+.youtube-tracks { background:#0c0c0c; }
+.youtube-grid { display:grid; grid-template-columns:repeat(6,1fr); gap:18px; margin-top:55px; }
+.youtube-card { grid-column:span 2; }
+.youtube-card:nth-child(1),.youtube-card:nth-child(2) { grid-column:span 3; }
+.youtube-thumb { position:relative; aspect-ratio:16/9; display:grid; place-items:center; overflow:hidden; background-position:center; background-size:cover; filter:saturate(.75); transition:.35s; }
+.youtube-thumb:after { content:""; position:absolute; inset:0; background:linear-gradient(0deg,rgba(0,0,0,.65),transparent 55%); }
+.youtube-card:hover .youtube-thumb { filter:saturate(1.1); transform:translateY(-4px); }
+.youtube-play { position:relative; z-index:2; width:54px; height:54px; display:grid; place-items:center; border:1px solid rgba(255,255,255,.7); border-radius:50%; background:rgba(0,0,0,.28); }
+.youtube-thumb small { position:absolute; z-index:2; right:15px; bottom:13px; color:rgba(255,255,255,.7); font:20px "Bebas Neue"; }
+.youtube-card>div:last-child { display:flex; justify-content:space-between; padding:14px 2px; border-bottom:1px solid #2d2d2d; }
+.youtube-card strong { font:18px "Bebas Neue"; letter-spacing:.8px; }
+.youtube-card>div:last-child span { color:#777; font-size:7px; letter-spacing:1.2px; }
 .story { position:relative; display:grid; grid-template-columns:1.4fr 1fr .45fr; gap:7vw; align-items:end; background:var(--cream); color:#101010; }
 .story-line { position:absolute; top:0; left:7vw; width:1px; height:80px; background:var(--coral); }
 .large-copy { font-size:clamp(3.3rem,5.7vw,7rem); line-height:.9; }
@@ -141,6 +153,8 @@ footer p { text-align:right; color:#555; font-size:7px; line-height:1.7; letter-
   .release-details { margin:auto; }
   .section-heading h2 em { margin-left:0; }
   .video-section { min-height:650px; }
+  .youtube-grid { grid-template-columns:1fr 1fr; }
+  .youtube-card,.youtube-card:nth-child(1),.youtube-card:nth-child(2) { grid-column:span 1; }
   .story { grid-template-columns:1fr; }
   .story-stat { display:flex; align-items:center; gap:15px; }
   .collab { grid-template-columns:1fr; }
@@ -155,6 +169,7 @@ footer p { text-align:right; color:#555; font-size:7px; line-height:1.7; letter-
 @media (max-width:560px) {
   .section { padding:90px 6vw; }
   .hero { min-height:800px; align-items:flex-end; padding-bottom:100px; }
+  .youtube-grid { grid-template-columns:1fr; }
   .hero-actions { align-items:flex-start; flex-direction:column; gap:22px; }
   .scroll-cue { display:none; }
   .section-heading.row { align-items:flex-start; flex-direction:column; gap:25px; }

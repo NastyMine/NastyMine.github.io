@@ -92,6 +92,30 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="youtube-tracks section">
+        <div className="section-heading row">
+          <div><p className="kicker">Video archive</p><h2>WATCH ON<br /><em>YOUTUBE</em></h2></div>
+          <p>Five cuts from the<br />Mr Melody catalog.</p>
+        </div>
+        <div className="youtube-grid">
+          {[
+            ["OgpgURrIwPI", "01"],
+            ["g7vwCaduUhg", "02"],
+            ["3QEF6A9UL9c", "03"],
+            ["SHfs00FJJvU", "04"],
+            ["kojQpF6TeL0", "05"],
+          ].map(([id, number]) => (
+            <a className="youtube-card" href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noreferrer" key={id}>
+              <div className="youtube-thumb" style={{ backgroundImage: `url(https://i.ytimg.com/vi/${id}/maxresdefault.jpg)` }}>
+                <span className="youtube-play"><Play /></span>
+                <small>{number}</small>
+              </div>
+              <div><strong>MR MELODY</strong><span>WATCH OFFICIAL VIDEO <Arrow /></span></div>
+            </a>
+          ))}
+        </div>
+      </section>
+
       <section className="story section" id="story">
         <div className="story-line" />
         <div className="story-intro">
