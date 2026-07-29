@@ -10,13 +10,13 @@ export const metadata: Metadata = {
     title: "Mr Melody — Jamaican Soul. Florida Heat.",
     description: "Reggae, dancehall, and R&B. Independently made.",
     type: "website",
-    images: [{ url: "/og.png", width: 1536, height: 882, alt: "Mr Melody — Jamaican Soul. Florida Heat." }],
+    images: [{ url: "/youtube-thumbnails/track-03.jpg", width: 1280, height: 720, alt: "Mr Melody — Jamaican Soul. Florida Heat." }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Mr Melody — Jamaican Soul. Florida Heat.",
     description: "Reggae, dancehall, and R&B. Independently made.",
-    images: ["/og.png"],
+    images: ["/youtube-thumbnails/track-03.jpg"],
   },
 };
 

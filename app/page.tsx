@@ -99,14 +99,14 @@ export default function Home() {
         </div>
         <div className="youtube-grid">
           {[
-            ["OgpgURrIwPI", "01"],
-            ["g7vwCaduUhg", "02"],
-            ["3QEF6A9UL9c", "03"],
-            ["SHfs00FJJvU", "04"],
-            ["kojQpF6TeL0", "05"],
-          ].map(([id, number]) => (
+            ["OgpgURrIwPI", "01", "/youtube-thumbnails/track-01.jpg"],
+            ["g7vwCaduUhg", "02", "/youtube-thumbnails/track-02.jpg"],
+            ["3QEF6A9UL9c", "03", "/youtube-thumbnails/track-03.jpg"],
+            ["SHfs00FJJvU", "04", "/youtube-thumbnails/track-04.jpg"],
+            ["kojQpF6TeL0", "05", "/youtube-thumbnails/track-05.jpg"],
+          ].map(([id, number, image]) => (
             <a className="youtube-card" href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noreferrer" key={id}>
-              <div className="youtube-thumb" style={{ backgroundImage: `url(https://i.ytimg.com/vi/${id}/maxresdefault.jpg)` }}>
+              <div className="youtube-thumb" style={{ backgroundImage: `url(${image})` }}>
                 <span className="youtube-play"><Play /></span>
                 <small>{number}</small>
               </div>

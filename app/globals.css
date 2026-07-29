@@ -19,7 +19,7 @@ button { color:inherit; }
 .menu-button { display:none; background:none; border:0; width:36px; }
 .menu-button span { display:block; height:1px; margin:7px 0; background:white; }
 .hero { min-height:100svh; position:relative; display:flex; align-items:center; overflow:hidden; }
-.hero-image { position:absolute; inset:0; background:url("/georgie-hero.png") center/cover no-repeat; transform:scale(1.015); animation:heroIn 1.6s ease-out both; }
+.hero-image { position:absolute; inset:0; background:url("/youtube-thumbnails/track-03.jpg") 72% center/cover no-repeat; transform:scale(1.015); animation:heroIn 1.6s ease-out both; }
 .hero-shade { position:absolute; inset:0; background:linear-gradient(90deg,rgba(8,8,8,.93) 0%,rgba(8,8,8,.64) 39%,rgba(8,8,8,.08) 72%),linear-gradient(0deg,rgba(8,8,8,.55),transparent 38%); }
 .hero-content { position:relative; z-index:2; width:90%; max-width:1400px; margin:auto; padding-top:90px; }
 .eyebrow,.kicker { margin:0 0 25px; font-size:10px; font-weight:600; letter-spacing:2.4px; text-transform:uppercase; color:#7a7a7a; }
@@ -63,7 +63,7 @@ h1 em { margin-left:6vw; }
 .primary-button.coral { border-color:var(--coral); background:var(--coral); }
 .primary-button.coral:hover { background:transparent; color:var(--coral); }
 .platforms { display:flex; flex-wrap:wrap; gap:15px; margin-top:25px; color:#666; font-size:7px; letter-spacing:1.1px; }
-.video-section { min-height:760px; position:relative; display:grid; place-items:center; overflow:hidden; background:linear-gradient(90deg,rgba(0,0,0,.3),rgba(0,0,0,.1)),url("/georgie-hero.png") 70% 40%/cover no-repeat; }
+.video-section { min-height:760px; position:relative; display:grid; place-items:center; overflow:hidden; background:linear-gradient(90deg,rgba(0,0,0,.3),rgba(0,0,0,.1)),url("/youtube-thumbnails/track-01.jpg") center/cover no-repeat; }
 .video-section:before { content:""; position:absolute; inset:0; backdrop-filter:saturate(.5) contrast(1.12); }
 .video-overlay { position:absolute; inset:0; background:radial-gradient(circle at 73% 50%,transparent 0 10%,rgba(0,0,0,.15) 35%,rgba(0,0,0,.75)),linear-gradient(90deg,rgba(0,168,204,.24),transparent 40%,rgba(255,107,53,.12)); }
 .video-copy { position:relative; z-index:2; text-align:center; }
@@ -115,7 +115,7 @@ h1 em { margin-left:6vw; }
 .news { background:#101010; }
 .news-grid { display:grid; grid-template-columns:1.35fr .65fr; gap:25px; }
 .news-image { position:relative; min-height:340px; display:flex; align-items:end; padding:30px; overflow:hidden; background:linear-gradient(145deg,#182e32,#0e0e0e 55%,#442016); }
-.main-image { min-height:520px; background:linear-gradient(0deg,rgba(0,0,0,.6),transparent),url("/georgie-hero.png") right/cover; }
+.main-image { min-height:520px; background:linear-gradient(0deg,rgba(0,0,0,.6),transparent),url("/youtube-thumbnails/track-04.jpg") center/cover; }
 .news-image:after { content:""; position:absolute; inset:0; background:linear-gradient(120deg,transparent,rgba(255,255,255,.08),transparent); transform:translateX(-100%); transition:.7s; }
 article:hover .news-image:after { transform:translateX(100%); }
 .news-image span { position:relative; z-index:2; font:50px/.85 "Bebas Neue"; color:rgba(255,255,255,.7); }
